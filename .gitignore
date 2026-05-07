@@ -1,0 +1,49 @@
+# --- Perl build and distribution artifacts ---
+/blib/
+/.build/
+_build/
+Build
+Build.bat
+Build.com
+Build.cmd
+/Makefile
+/Makefile.old
+/MANIFEST.bak
+/META.yml
+/META.json
+/MYMETA.*
+/pm_to_blib
+/nytprof.out
+/cover_db/
+
+# --- Dependency management ---
+# If using Carton or local::lib, ignore local modules
+/local/
+.carton/
+
+# --- Perl testing/tooling temporary files ---
+.last_cover_stats
+*.o
+*.bs
+/_eumm/
+/.tidyall.d/
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- Editor and IDEs ---
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# --- Local Config ---
+# Do not commit personal configuration, but consider
+# committing a template file like 'config.yml.example'
+*.env
+config.yml
+secrets.txt
+
+# --- Archives ---
+*.zip
